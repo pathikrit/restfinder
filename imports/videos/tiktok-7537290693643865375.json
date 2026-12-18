@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@club.raisin/photo/7537290693643865375",
+  "added_at": "2026-12-18T17:17:50.682496Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50161985",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41420291",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50122996",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50160405",
+      "type": "Hidden / Speakeasy"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50130554",
+      "type": "Bars"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@traveleen_gurl/video/7265481765152623914",
+  "added_at": "2026-12-18T17:16:38.380486Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50126944",
+      "type": "Restaurant"
+    }
+  ]
+}

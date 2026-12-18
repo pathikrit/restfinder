@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@sadgirlnic_/video/7664810349052349709",
+  "added_at": "2026-12-18T17:14:06.634059Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50183583",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50161985",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50167774",
+      "type": "Restaurant"
+    }
+  ]
+}

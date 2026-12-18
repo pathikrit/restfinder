@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@isaaclikes_/video/7273538118798708014",
+  "added_at": "2026-12-18T17:16:14.215423Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40581363",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41490544",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40380517",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40512445",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40388787",
+      "type": "Restaurant"
+    }
+  ]
+}

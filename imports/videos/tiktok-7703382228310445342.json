@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@mister11eleven/video/7703382228310445342",
+  "added_at": "2026-12-18T17:12:07.824507Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50016982",
+      "type": "Restaurant"
+    }
+  ]
+}

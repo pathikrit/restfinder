@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@elizabethfow/photo/7515862604145839391",
+  "added_at": "2026-12-18T17:18:32.951693Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40577007",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50162068",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50126938",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40751835",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50128982",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40378874",
+      "type": "Bars"
+    }
+  ]
+}

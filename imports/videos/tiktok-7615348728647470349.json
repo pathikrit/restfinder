@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@_ashtinevans/video/7615348728647470349",
+  "added_at": "2026-12-18T17:15:20.347266Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:41395716",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50075683",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50146925",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50044153",
+      "type": "Restaurant"
+    }
+  ]
+}

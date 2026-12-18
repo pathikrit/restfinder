@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@njdotcom/video/7704809320264862989",
+  "added_at": "2026-12-18T17:12:16.216955Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:b5122f12ca003d64c11e",
+      "type": "Hidden / Speakeasy",
+      "fallback": {
+        "name": "No. 75",
+        "address": "75 Montgomery St, Jersey City, NJ 07302",
+        "latitude": 40.716819301135,
+        "longitude": -74.037746122656
+      }
+    },
+    {
+      "restaurant_id": "social_video:42f2f40d7f62e8be33c6",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Taste of North China (缘聚轩)",
+        "address": "75 Montgomery St, Jersey City, NJ 07302",
+        "latitude": 40.716819301135,
+        "longitude": -74.037746122656
+      }
+    }
+  ]
+}

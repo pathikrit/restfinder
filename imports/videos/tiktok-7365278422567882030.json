@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@traveleen_gurl/video/7365278422567882030",
+  "added_at": "2026-12-18T17:19:15.454524Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:52f5a6e8f3f698d4c15f",
+      "type": "Coffee Shops",
+      "fallback": {
+        "name": "Good Coconut 好好椰",
+        "address": "41-28 Main St, Unit T6, Flushing, NY 11355",
+        "latitude": 40.757348554116,
+        "longitude": -73.829075639723
+      }
+    }
+  ]
+}

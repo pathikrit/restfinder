@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/reel/DdFHpAjpvBj/",
+  "added_at": "2026-12-18T15:22:44.531392Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:48b95dd89fc7b0c59ade",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Sushi Yukimi",
+        "address": "247A Elizabeth St, New York, NY",
+        "latitude": 40.723502,
+        "longitude": -73.99408
+      }
+    }
+  ]
+}

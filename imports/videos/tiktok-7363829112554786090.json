@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@njdigest/video/7363829112554786090",
+  "added_at": "2026-12-18T17:19:19.317734Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:8489dc44d9478f44db65",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Leo's Barbecue",
+        "address": "4947 Stelton Rd, South Plainfield, NJ 07080",
+        "latitude": 40.549464342483,
+        "longitude": -74.430519415313
+      }
+    }
+  ]
+}

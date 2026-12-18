@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@jeffreyinnyc/video/7336926272381029678",
+  "added_at": "2026-12-18T17:19:21.166657Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:41547298",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41112524",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41212364",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41307738",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50003242",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41210127",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41178691",
+      "type": "Bars"
+    }
+  ]
+}

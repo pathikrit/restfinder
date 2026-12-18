@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@uncovermore/video/7294809475318435102",
+  "added_at": "2026-12-18T17:15:49.687564Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50137584",
+      "type": "Restaurant"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@welovenewjersey999/photo/7372152839289736494",
+  "added_at": "2026-12-18T17:19:06.043764Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:df996a5f4f7b3b0bf341",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Diane's Dairy",
+        "address": "446 Main Road, Suite 8, Towaco, NJ 07082",
+        "latitude": 40.917415003994,
+        "longitude": -74.357915198337
+      }
+    },
+    {
+      "restaurant_id": "social_video:b50941ef5e8cdade65b6",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Last Licks Homemade Ice Cream",
+        "address": "134 Ridgedale Avenue, East Hanover, NJ 07936",
+        "latitude": 40.817099161147,
+        "longitude": -74.382452477591
+      }
+    },
+    {
+      "restaurant_id": "social_video:ed4d324f29d0eb4827d3",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Magic Fountain Ice Cream Shop",
+        "address": "498 Morris Ave, Summit, NJ 07901",
+        "latitude": 40.725491151987,
+        "longitude": -74.37243951188
+      }
+    },
+    {
+      "restaurant_id": "social_video:471270dfb9b2012b61d0",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Randy’s Homemade Ice Cream",
+        "address": "322 Wanaque Avenue, Suite D, Pompton Lakes, NJ 07442",
+        "latitude": 41.002553942256,
+        "longitude": -74.291215138766
+      }
+    },
+    {
+      "restaurant_id": "social_video:1f500c7524415719706a",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Scoop To My Lou",
+        "address": "59 Main Street, East Brunswick, NJ 08816",
+        "latitude": 40.40591374093,
+        "longitude": -74.375759305979
+      }
+    },
+    {
+      "restaurant_id": "social_video:8c2bf0cbe5cf2db05f64",
+      "type": "Dessert",
+      "fallback": {
+        "name": "The Ice Cream House",
+        "address": "940 Amboy Avenue, Edison, NJ 08837",
+        "latitude": 40.533493185048,
+        "longitude": -74.333307048779
+      }
+    }
+  ]
+}

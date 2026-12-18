@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@foodievacation/video/7279824451695381791",
+  "added_at": "2026-12-18T17:16:01.925647Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:3ee6b1f4846a86dc4853",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Nasrin’s Kitchen",
+        "address": "35 West 57th Street, 2nd Floor, New York, NY 10019",
+        "latitude": 40.764063,
+        "longitude": -73.975814
+      }
+    }
+  ]
+}

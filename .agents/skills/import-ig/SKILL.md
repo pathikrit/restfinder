@@ -10,7 +10,9 @@ with a model. Read the repository `AGENTS.md` before starting.
 
 No `import` command or `--import-db` use is allowed while preparing or reviewing
 drafts. A human must explicitly approve the final displayed table for either a
-single source or an entire clearly enumerated batch before any Neon write.
+single source or an entire clearly enumerated batch before restaurant/reference writes.
+Recording successful parsing metadata, including zero-result outcomes, is part of
+the requested ingest workflow and does not approve restaurant imports.
 
 ## Choose the workflow
 
@@ -32,6 +34,8 @@ Status is read-only and identifies an Instagram post consistently across
 canonical `/<kind>/<post-id>/` and creator-prefixed
 `/<username>/<kind>/<post-id>/` paths. If it reports `Imported: yes`, retain the
 existing rows for the final summary and skip download, analysis, and model use.
+Also skip `Parsed: yes` zero-result sources. For parsed sources awaiting import,
+reuse the local reviewed draft or the stored database draft; do not reanalyze.
 Only analyze an existing source after the user explicitly authorizes reimport;
 a general batch-import request is not reimport approval.
 
@@ -50,7 +54,8 @@ validation.
 
 ## Delegated batch preparation
 
-The primary agent owns authorization and all database writes.
+The primary agent owns authorization and restaurant/reference writes. Delegated
+analysis may record successful parsing metadata under the same completion rules.
 
 1. Normalize and deduplicate the URLs, then divide only the non-imported sources
    into disjoint, bounded groups. Delegate groups to available subagents when
@@ -68,9 +73,33 @@ The primary agent owns authorization and all database writes.
    consolidates all rows. Resolve failures and corrections before asking for
    approval. Do not allow an agent's summary to substitute for primary review.
 
+## Parsing coverage and memory
+
+Treat each post as potentially containing many places. Extract every grounded
+venue across speech, captions, overlays, every video segment, and every slide;
+one frame or slide can list multiple venues. Do not stop after the first place.
+Reconcile numbered lists and deduplicate repeated mentions, preserving evidence.
+
+Persist successfully parsed URLs in the database by platform and stable post ID,
+including completed posts with zero eligible restaurants. Check this ledger before
+downloading or spending model tokens. Skip completed zero-result posts; reuse
+saved drafts for parsed posts awaiting review. Creator-prefixed Instagram URLs
+and alternate TikTok creator paths for the same post must share an identity.
+Do not record access failures, model timeouts, incomplete carousels, or unreviewed
+partial extraction as successful zero-result parsing. Preserve failure reasons
+separately so a retry remains possible. If a completed draft is later found to
+have incomplete coverage, use `invalidate-reviewed "POST_URL" --reason "..."`
+to retain its draft while marking it incomplete before repairing the analysis.
+
+For slides, scroll or advance from the first through the last slide and verify
+the displayed slide count; inspect all places on each slide. A cover or headline
+is not complete evidence. If any slide is inaccessible, mark the source blocked
+and request the complete media rather than caching an empty result.
+
 ## Analyze a source
 
-For a video, analyze the post directly:
+For a video, analyze the post directly (successful analysis records parsing
+metadata, including zero results, without importing restaurants):
 
 ```bash
 PYTHONPATH=src uv run python -m restfinder.social_video analyze "POST_URL"
@@ -100,8 +129,14 @@ do not analyze a partial carousel. Analyze the complete directory with:
 
 ```bash
 PYTHONPATH=src uv run python -m restfinder.social_video analyze \
-  ".restfinder/carousels/<platform>-<post-id>" --source-url "POST_URL"
+  ".restfinder/carousels/<platform>-<post-id>" --source-url "POST_URL" --complete-media
 ```
+
+Only pass `--complete-media` after verifying every slide. To record a completed
+manual review with zero results, use `record-reviewed "POST_URL" --reason
+"Complete review: no eligible venues"`; for reviewed drafts add `--draft PATH`.
+Never use this command for access failures or partial media. `--reanalyze`
+requires explicit reanalysis authorization for a previously parsed source.
 
 ## Review and approval
 
@@ -127,9 +162,14 @@ that displayed batch. Analysis, corrections, or approval of a different batch
 never authorize a Neon write.
 
 For large batches, generate the review artifact deterministically with
-`scripts/render_batch_review.py`; pass the preflighted existing and intentionally
-excluded line numbers explicitly. Read the rendered artifact before presenting
-it, and supplement its generic no-draft entries with the known failure reasons.
+this skill's `scripts/render_batch_review.py`. Supply a JSON inventory containing
+each source's `line`, `url`, `classification`, `reason`, and optional `draft`,
+`reviewed`, and existing `restaurants`. Classify only reviewed nonempty drafts as
+`ready`; enumerate existing, excluded, blocked, and pending sources explicitly.
+Run from the repository with `PYTHONPATH=src uv run python
+.agents/skills/import-ig/scripts/render_batch_review.py INVENTORY --output STEM`.
+Read the rendered artifact before presenting it. The JSON includes draft hashes
+so approval can be tied to the exact reviewed contents.
 
 ## Import and audit after approval
 

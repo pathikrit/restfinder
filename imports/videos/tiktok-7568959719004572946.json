@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@lefoodguide_/photo/7568959719004572946",
+  "added_at": "2026-12-18T17:15:44.552609Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50148663",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50144859",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50164052",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50114438",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50098784",
+      "type": "Restaurant"
+    }
+  ]
+}

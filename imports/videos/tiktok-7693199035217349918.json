@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@foodbystern/video/7693199035217349918",
+  "added_at": "2026-12-18T17:13:05.472183Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50105474",
+      "type": "Restaurant"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/reel/Cwq5dFJsMFJ/",
+  "added_at": "2026-12-18T15:23:03.909591Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:2ffeffef7e0049216547",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Chef's Table",
+        "address": "2161 Oak Tree Rd, Edison, NJ 08820",
+        "latitude": 40.577203368962,
+        "longitude": -74.381545154323
+      }
+    },
+    {
+      "restaurant_id": "social_video:b07c4119ef441d1527eb",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Delhi 6 Indian Kitchen",
+        "address": "1353 Stelton Rd, Piscataway, NJ 08854",
+        "latitude": 40.540373799608,
+        "longitude": -74.423191736816
+      }
+    },
+    {
+      "restaurant_id": "social_video:27e294477c6a4b73ec48",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Empyrean Indian Kitchen & Bar",
+        "address": "20 Hudson Place, Hoboken, NJ 07030",
+        "latitude": 40.735763441773,
+        "longitude": -74.028412115605
+      }
+    },
+    {
+      "restaurant_id": "social_video:351405d3bc692f950a9c",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Namaste Momo Cottage",
+        "address": "3623 John F. Kennedy Boulevard, Jersey City, NJ 07307",
+        "latitude": 40.754250393325,
+        "longitude": -74.048115449288
+      }
+    },
+    {
+      "restaurant_id": "social_video:135752c8d5aba014ed9c",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Szechaun Mirchi",
+        "address": "850 Newark Ave, Jersey City, NJ 07306",
+        "latitude": 40.735939373733,
+        "longitude": -74.067050089621
+      }
+    }
+  ]
+}

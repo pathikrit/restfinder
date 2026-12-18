@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@thekatieromero/video/7235752215712058670",
+  "added_at": "2026-12-18T17:17:14.135830Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50149025",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50094519",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50052110",
+      "type": "Bars"
+    }
+  ]
+}

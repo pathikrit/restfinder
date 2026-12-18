@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@alice_likes_food/video/7682340351234919711",
+  "added_at": "2026-12-18T17:14:20.167575Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50185993",
+      "type": "Restaurant"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@_hitakshi/video/7569447172354116894",
+  "added_at": "2026-12-18T17:15:42.834458Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:46056425f6e2628a7832",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Omakaseed",
+        "address": "132 W 47th St, New York, NY 10036",
+        "latitude": 40.758419,
+        "longitude": -73.983282
+      }
+    }
+  ]
+}

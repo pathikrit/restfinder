@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@croissantsandcaviar/video/7693269447037046029",
+  "added_at": "2026-12-18T17:13:02.083729Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50133647",
+      "type": "Bars"
+    }
+  ]
+}

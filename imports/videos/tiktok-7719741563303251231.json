@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@tara.shepherd/photo/7719741563303251231",
+  "added_at": "2026-12-18T17:11:42.526572Z",
+  "restaurants": [
+    {
+      "restaurant_id": "kmz:ricks-list:70a05f55e819c114dde3",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50190833",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50091156",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50171130",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50077236",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50179748",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "social_video:fe0b0a526dc9336bcc1c",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "YŪGIN",
+        "address": "767 5th Ave., 37th Floor, New York, NY 10153",
+        "latitude": 40.764013475174,
+        "longitude": -73.973188985807
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50183082",
+      "type": "Restaurant"
+    }
+  ]
+}

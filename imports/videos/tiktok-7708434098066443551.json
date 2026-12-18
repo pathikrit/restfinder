@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@ethn.fm/video/7708434098066443551",
+  "added_at": "2026-12-18T17:12:06.080748Z",
+  "restaurants": [
+    {
+      "restaurant_id": "kmz:zoo-boozes-hidden:697b88c726686b647aba",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50145228",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "kmz:zoo-boozes-hidden:24c3d3ef0c0e224ab850",
+      "type": "Hidden / Speakeasy"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@fiyahfeasts/video/7286646899879333163",
+  "added_at": "2026-12-18T17:15:56.890005Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50074239",
+      "type": "Restaurant"
+    }
+  ]
+}

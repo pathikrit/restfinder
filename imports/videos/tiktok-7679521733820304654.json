@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@theparcollective/photo/7679521733820304654",
+  "added_at": "2026-12-18T17:14:44.867073Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50171495",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50169546",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50172689",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50145811",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50166066",
+      "type": "Bars"
+    }
+  ]
+}

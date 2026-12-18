@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@johnnyeatsnyc/video/7521376979954814238",
+  "added_at": "2026-12-18T17:18:01.068472Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50163078",
+      "type": "Restaurant"
+    }
+  ]
+}

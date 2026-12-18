@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@theluxementor/video/7673898458108923166",
+  "added_at": "2026-12-18T17:14:53.429663Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50147506",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41159801",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41118839",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40369608",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50177567",
+      "type": "Restaurant"
+    }
+  ]
+}

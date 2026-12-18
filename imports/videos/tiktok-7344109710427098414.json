@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@thebingbuzz/video/7344109710427098414",
+  "added_at": "2026-12-18T17:17:20.940549Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40835821",
+      "type": "Restaurant"
+    }
+  ]
+}

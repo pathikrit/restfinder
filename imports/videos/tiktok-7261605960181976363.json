@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@jeffreyinnyc/video/7261605960181976363",
+  "added_at": "2026-12-18T17:16:17.996055Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:51abe5c7d895058cf403",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Russ & Daughters",
+        "address": "179 E. Houston Street, New York, NY 10002",
+        "latitude": 40.722532,
+        "longitude": -73.98832
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40732665",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50066715",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41612461",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50118535",
+      "type": "Fast Food"
+    }
+  ]
+}

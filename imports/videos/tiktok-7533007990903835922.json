@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@cameraeatsfirst.nyc/photo/7533007990903835922",
+  "added_at": "2026-12-18T17:18:02.837580Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50141965",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50122847",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50112960",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50158488",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50060105",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50101068",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50111665",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50151969",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50139089",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50148046",
+      "type": "Restaurant"
+    }
+  ]
+}

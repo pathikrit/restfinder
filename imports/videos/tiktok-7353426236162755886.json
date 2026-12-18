@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@silver_fork_foodie/video/7353426236162755886",
+  "added_at": "2026-12-18T17:19:34.112122Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:54f8775f20c979006cbf",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Bhog Indian Restaurant",
+        "address": "2 John F Kennedy Blvd, Somerset, NJ 08873",
+        "latitude": 40.510306288043,
+        "longitude": -74.491874816619
+      }
+    },
+    {
+      "restaurant_id": "social_video:cd784249d18e6988f2f4",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Nagpuri Saoji",
+        "address": "1477 Oak Tree Rd, Iselin, NJ 08830",
+        "latitude": 40.573360302798,
+        "longitude": -74.328877728916
+      }
+    },
+    {
+      "restaurant_id": "social_video:82ada0083f6e4eb0f513",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Mejwaani",
+        "address": "1103 Inman Ave, Edison, NJ 08820",
+        "latitude": 40.59686678059,
+        "longitude": -74.363487256972
+      }
+    },
+    {
+      "restaurant_id": "social_video:68cf070050ccdb84abf4",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "A2B Indian Veg Restaurant - South Plainfield",
+        "address": "6400 Hadley Road, South Plainfield, NJ 07080",
+        "latitude": 40.553483493899,
+        "longitude": -74.423914589796
+      }
+    },
+    {
+      "restaurant_id": "social_video:d53305e7346ceafd2225",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Amma's Kitchen",
+        "address": "1671 Oak Tree Road, Edison, NJ 08820",
+        "latitude": 40.572743729328,
+        "longitude": -74.341791288859
+      }
+    },
+    {
+      "restaurant_id": "social_video:39a1ab3de343e2d6112b",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Kathiyawadi Kitchen",
+        "address": "20 Jernee Mill Rd, Store 3, Sayreville, NJ 08872",
+        "latitude": 40.454274195026,
+        "longitude": -74.366754340432
+      }
+    },
+    {
+      "restaurant_id": "social_video:2abe9a0b6ff82d9a926b",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Pakvaan Desi Spice",
+        "address": "1700 Oak Tree Road, Suites 9 & 10, Edison, NJ 08820",
+        "latitude": 40.572577054502,
+        "longitude": -74.346599369765
+      }
+    },
+    {
+      "restaurant_id": "social_video:b07c4119ef441d1527eb",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Delhi 6 Indian Kitchen",
+        "address": "1353 Stelton Rd, Piscataway, NJ 08854",
+        "latitude": 40.540373799608,
+        "longitude": -74.423191736816
+      }
+    },
+    {
+      "restaurant_id": "social_video:c7ae00ade3ee17de56d7",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Vatan Indian Vegetarian Cuisine & Bakery",
+        "address": "808 Newark Ave, Jersey City, NJ 07306",
+        "latitude": 40.735680363936,
+        "longitude": -74.06539824782
+      }
+    },
+    {
+      "restaurant_id": "social_video:df097c0c1d926a1f8e1d",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Kesar’s – An Indian Thali",
+        "address": "1700 Oak Tree Rd #17, Edison, NJ 08820",
+        "latitude": 40.572577054502,
+        "longitude": -74.346599369765
+      }
+    }
+  ]
+}

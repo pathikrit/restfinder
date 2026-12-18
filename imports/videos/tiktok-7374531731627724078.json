@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@infatuation_nyc/photo/7374531731627724078",
+  "added_at": "2026-12-18T17:19:03.775409Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40368752",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40581363",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50045647",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41490544",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41040365",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50137060",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40662196",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50116782",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50156268",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50119000",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50130554",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50059464",
+      "type": "Restaurant"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@sistersnacking/video/7257239899135577390",
+  "added_at": "2026-12-18T17:17:04.074824Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:6d10605f2ee2774577c6",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Nômade Westport",
+        "address": "150 MAIN ST, WESTPORT, CT, 06880",
+        "latitude": 41.143178734071,
+        "longitude": -73.361784897989
+      }
+    },
+    {
+      "restaurant_id": "social_video:7fefdafe856d9d86e40e",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Colony Grill Fairfield",
+        "address": "1520 POST RD, FAIRFIELD, CT, 06824",
+        "latitude": 41.141128135106,
+        "longitude": -73.258468989699
+      }
+    },
+    {
+      "restaurant_id": "social_video:f3a40d07240ec1cb739d",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Colony Grill Norwalk",
+        "address": "515 WEST AVE, NORWALK, CT, 06850",
+        "latitude": 41.11186313572,
+        "longitude": -73.416426752361
+      }
+    },
+    {
+      "restaurant_id": "social_video:8e95627f4dc7f5ee494f",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Colony Grill Stamford",
+        "address": "172 MYRTLE AVE, STAMFORD, CT, 06902",
+        "latitude": 41.051015863187,
+        "longitude": -73.527220970793
+      }
+    }
+  ]
+}

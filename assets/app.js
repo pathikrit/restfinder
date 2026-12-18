@@ -148,7 +148,10 @@ function googleMapsFallbackHtml(restaurant) {
 }
 
 function referenceNames(restaurant) {
-  return (restaurant.references || []).map(item => referenceLabel(item.reference || ''));
+  return (restaurant.references || []).map(item => {
+    const label = referenceLabel(item.reference || '');
+    return ['Instagram', 'TikTok'].includes(label) ? 'Social Media' : label;
+  });
 }
 
 function typeOptions() {

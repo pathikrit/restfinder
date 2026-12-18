@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@infatuation_nyc/photo/7528423771523386637",
+  "added_at": "2026-12-18T17:18:06.837009Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50101002",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50135627",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "kmz:ricks-list:8f6f92dd1a6b864aad4b",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50163506",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "social_video:afd6215838a3346b86fb",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Orwashers Bakery Upper East Side",
+        "address": "308 East 78th Street, New York, NY 10075",
+        "latitude": 40.772237,
+        "longitude": -73.955053
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50131559",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "social_video:7fedee2d2a97cc910971",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Prospect Butcher Co.",
+        "address": "665 Vanderbilt Avenue, Brooklyn, NY 11238",
+        "latitude": 40.677,
+        "longitude": -73.968778
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50149204",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50180332",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50163417",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50177568",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41612461",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50056945",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50127974",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41511427",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50118009",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50112623",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50114996",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "social_video:86d9db772372632fb84e",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Jacques Torres Chocolate Grand Central",
+        "address": "89 East 42nd Street, New York, NY 10017",
+        "latitude": 40.752732,
+        "longitude": -73.977218
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50084571",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50158538",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50143461",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50085369",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50078776",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50106220",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50056507",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41658464",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50099859",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50121471",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "social_video:a53913ac0fc1b15d3b88",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Costco Food Court Astoria",
+        "address": "32-50 Vernon Boulevard, Queens, NY 11106",
+        "latitude": 40.767431,
+        "longitude": -73.939196
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50143155",
+      "type": "Dessert"
+    }
+  ]
+}

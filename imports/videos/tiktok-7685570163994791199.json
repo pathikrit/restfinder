@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@trishaeatsny/video/7685570163994791199",
+  "added_at": "2026-12-18T17:12:53.909806Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40727750",
+      "type": "Restaurant"
+    }
+  ]
+}

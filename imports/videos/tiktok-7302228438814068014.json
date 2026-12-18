@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@beli_eats/video/7302228438814068014",
+  "added_at": "2026-12-18T17:15:48.078723Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40369608",
+      "type": "Restaurant"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@casserolebites/video/7596099044326247735",
+  "added_at": "2026-12-18T17:15:35.330303Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50180247",
+      "type": "Restaurant"
+    }
+  ]
+}

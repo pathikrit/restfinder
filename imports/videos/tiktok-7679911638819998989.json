@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@manishainmanhattan/video/7679911638819998989",
+  "added_at": "2026-12-18T17:13:29.219492Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50181502",
+      "type": "Restaurant"
+    }
+  ]
+}

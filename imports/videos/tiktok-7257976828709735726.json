@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@njdotcom/video/7257976828709735726",
+  "added_at": "2026-12-18T17:16:59.012171Z",
+  "restaurants": [
+    {
+      "restaurant_id": "kmz:ricks-list:f29c846ea60c4df0e5cb",
+      "type": "Coffee Shops"
+    }
+  ]
+}

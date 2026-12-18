@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@discoverymatt/video/7693366625587711262",
+  "added_at": "2026-12-18T17:13:03.576865Z",
+  "restaurants": [
+    {
+      "restaurant_id": "kmz:ricks-list:0c9affd8977d608b5a14",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41547298",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40370168",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41443837",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50137565",
+      "type": "Restaurant"
+    }
+  ]
+}

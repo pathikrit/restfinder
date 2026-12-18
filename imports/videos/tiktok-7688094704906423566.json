@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@stevenmotocooks/video/7688094704906423566",
+  "added_at": "2026-12-18T17:13:42.347481Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50161985",
+      "type": "Restaurant"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/p/C4gXH8stNsZ/",
+  "added_at": "2026-12-18T15:22:58.864706Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50126371",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50144230",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41172527",
+      "type": "Restaurant"
+    }
+  ]
+}

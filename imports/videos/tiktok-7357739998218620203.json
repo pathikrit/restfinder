@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@imma_eat_this/video/7357739998218620203",
+  "added_at": "2026-12-18T17:19:32.337274Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50143493",
+      "type": "Restaurant"
+    }
+  ]
+}

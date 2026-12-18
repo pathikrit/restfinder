@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/reel/Db1qe-tOHf8/",
+  "added_at": "2026-12-18T15:22:46.361169Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:9a0bea26a6440d488ff2",
+      "type": "Fast Food",
+      "fallback": {
+        "name": "Lev",
+        "address": "Lafayette St & E Houston St, New York, NY 10012",
+        "latitude": 40.7251609,
+        "longitude": -73.995271
+      }
+    }
+  ]
+}

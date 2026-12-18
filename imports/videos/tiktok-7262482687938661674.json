@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@jyu.eats/video/7262482687938661674",
+  "added_at": "2026-12-18T17:16:52.114989Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50128573",
+      "type": "Restaurant"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/reel/C5Qb0IXr56a/",
+  "added_at": "2026-12-18T15:22:54.548820Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:4e45d7237f93173c0919",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Raphaël's Bakery",
+        "address": "146 Mason St, Greenwich, CT 06830",
+        "latitude": 41.027984777081,
+        "longitude": -73.624042043507
+      }
+    },
+    {
+      "restaurant_id": "social_video:5a2ee4583eafd8b8722d",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "l'escale",
+        "address": "500 Steamboat Rd, Greenwich, CT 06830",
+        "latitude": 41.0180824,
+        "longitude": -73.6236434
+      }
+    },
+    {
+      "restaurant_id": "social_video:4ceee009aa45485c6826",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Mōlì",
+        "address": "253 Greenwich Ave, Greenwich, CT 06830",
+        "latitude": 41.02649,
+        "longitude": -73.625634
+      }
+    }
+  ]
+}

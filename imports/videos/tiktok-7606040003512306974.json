@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@infoclubsnyc/photo/7606040003512306974",
+  "added_at": "2026-12-18T17:15:26.125314Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50125788",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50151045",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50133647",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50177567",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50133673",
+      "type": "Restaurant"
+    }
+  ]
+}

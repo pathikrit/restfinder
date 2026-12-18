@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@aahrtshop/photo/7597854031498824973",
+  "added_at": "2026-12-18T17:15:23.955896Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50099812",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50119094",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50000801",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50116922",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50159947",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50051704",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50144744",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50089448",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50016982",
+      "type": "Bars"
+    }
+  ]
+}

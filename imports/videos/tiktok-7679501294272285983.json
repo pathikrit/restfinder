@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@bigapple_appetite/photo/7679501294272285983",
+  "added_at": "2026-12-18T17:14:50.922169Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50131509",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50161952",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50109132",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "social_video:1c7577d4b376695ab14a",
+      "type": "Bars",
+      "fallback": {
+        "name": "Le Bar Penelope",
+        "address": "14 East60thStreet, New York, NY10022",
+        "latitude": 40.764372597121,
+        "longitude": -73.971362201788
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50048838",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50126938",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50102230",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50133647",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50181638",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40383464",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50126034",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50192112",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50161053",
+      "type": "Restaurant"
+    }
+  ]
+}

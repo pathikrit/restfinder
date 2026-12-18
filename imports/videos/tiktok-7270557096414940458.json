@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@morgan.raum/video/7270557096414940458",
+  "added_at": "2026-12-18T17:16:16.161725Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:41574774",
+      "type": "Restaurant"
+    }
+  ]
+}

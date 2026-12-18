@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@would.i.order.it.again/video/7688499469104516382",
+  "added_at": "2026-12-18T17:13:38.952879Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50183723",
+      "type": "Coffee Shops"
+    }
+  ]
+}

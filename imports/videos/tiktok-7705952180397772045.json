@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@aarushiseats/video/7705952180397772045",
+  "added_at": "2026-12-18T17:12:18.032449Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:f4b8e0fad64491303f0f",
+      "type": "Hidden / Speakeasy"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50161363",
+      "type": "Restaurant"
+    }
+  ]
+}

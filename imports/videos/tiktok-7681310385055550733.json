@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@jericafeasts/video/7681310385055550733",
+  "added_at": "2026-12-18T17:14:36.209809Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50179773",
+      "type": "Restaurant"
+    }
+  ]
+}

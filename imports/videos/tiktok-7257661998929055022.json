@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@pictureperfectluis/video/7257661998929055022",
+  "added_at": "2026-12-18T17:17:02.435790Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50135393",
+      "type": "Restaurant"
+    }
+  ]
+}

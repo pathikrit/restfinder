@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/reel/CzJQmcAO-6h/",
+  "added_at": "2026-12-18T15:23:02.256278Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:f78faceb32bb552572f3",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Cafe Miel",
+        "address": "138 W Central Blvd, Palisades Park, NJ",
+        "latitude": 40.851249531268,
+        "longitude": -74.002850362607
+      }
+    }
+  ]
+}

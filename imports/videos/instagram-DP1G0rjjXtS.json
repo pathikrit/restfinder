@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/reel/DP1G0rjjXtS/",
+  "added_at": "2026-12-18T15:22:48.198565Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:ac537d9bf02f5098b9d5",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Meximodo Jersey City",
+        "address": "25 Christopher Columbus Drive, Jersey City, NJ 07302",
+        "latitude": 40.716859,
+        "longitude": -74.03321
+      }
+    }
+  ]
+}

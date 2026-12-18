@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@beli_eats/video/7605045631958191374",
+  "added_at": "2026-12-18T17:15:18.170705Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50049804",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41545595",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "kmz:ricks-list:70a05f55e819c114dde3",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50152150",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50119572",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41461099",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50065089",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50110456",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50101661",
+      "type": "Restaurant"
+    }
+  ]
+}

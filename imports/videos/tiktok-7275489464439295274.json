@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@feedyourgirlfriend/video/7275489464439295274",
+  "added_at": "2026-12-18T17:16:05.697528Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:8e294cd367d6c3c77d84",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Sarisa Cafe",
+        "address": "243 E 53rd St, 2nd Fl, New York, NY",
+        "latitude": 40.757193,
+        "longitude": -73.967699
+      }
+    }
+  ]
+}

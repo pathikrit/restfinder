@@ -157,11 +157,23 @@ idempotent. The skill must never run the `import` command or pass `--import-db`
 before the user approves the displayed one-post review. It must not commit or
 push Git changes unless requested.
 
-Before analysis, the skill checks the canonical post URL against
-`restaurant_references.reference` in Neon. If the URL is already present, it
-shows the existing rows and waits for explicit reimport confirmation before
-downloading or using a model. Reimport confirmation does not replace the later
-approval of the newly extracted review table.
+Before analysis, check both `social_post_analyses` and existing references.
+The ledger keys completed parsing by platform and stable post ID, including
+zero-result posts, independently of restaurant references. `status` reports
+`Parsed: yes` for either a completed ledger row or imported references. Reuse
+its saved draft (preserving local review corrections) without model calls;
+`--reanalyze` requires explicit reanalysis authorization. Failed downloads,
+timeouts, and incomplete carousels must never be marked parsed.
+
+Successful video analysis stores its draft in the ledger, including an empty
+venue list. Carousels require verified complete media and `--complete-media`
+before analysis records completion, or a later `record-reviewed URL --reason
+REASON --draft PATH` after every slide has been reviewed. `record-reviewed`
+without a draft records a complete zero-result review. These metadata writes
+do not import restaurant rows or references; those still require approval.
+Approved imports update the ledger in the same transaction as references.
+Extract every grounded venue per video/frame/slide, including multiple places
+within one image, and traverse every carousel slide before recording completion.
 
 ## Legacy mentions
 

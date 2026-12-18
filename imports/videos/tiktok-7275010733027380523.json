@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@felieats/video/7275010733027380523",
+  "added_at": "2026-12-18T17:16:11.887420Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:629bd4c94fa3313e8e8c",
+      "type": "Hidden / Speakeasy",
+      "fallback": {
+        "name": "Himitsu Flushing",
+        "address": "157-02 NORTHERN BOULEVARD, Queens, 11354",
+        "latitude": 40.763732630666,
+        "longitude": -73.808085493365
+      }
+    }
+  ]
+}

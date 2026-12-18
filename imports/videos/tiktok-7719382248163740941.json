@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@cullenmo/video/7719382248163740941",
+  "added_at": "2026-12-18T17:11:44.572493Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:bf233ace9242aabc2c03",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Plate",
+        "address": "172 Front Street, Brooklyn, NY 11201",
+        "latitude": 40.701943,
+        "longitude": -73.985726
+      }
+    }
+  ]
+}

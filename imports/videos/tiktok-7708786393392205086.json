@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@northjerseynews/video/7708786393392205086",
+  "added_at": "2026-12-18T17:11:51.562766Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:3197ae74dee4f77b7689",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Sushi by Sea",
+        "address": "632 Bergen Boulevard, Ridgefield, NJ 07657",
+        "latitude": 40.829103313987,
+        "longitude": -73.993922691578
+      }
+    },
+    {
+      "restaurant_id": "social_video:58511fba3d732d67a9c1",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Umai Omakase",
+        "address": "18 Grove Ave, Verona, NJ 07044",
+        "latitude": 40.833808991089,
+        "longitude": -74.248033965994
+      }
+    },
+    {
+      "restaurant_id": "social_video:92ba98f662455a4ed86a",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "ButterFish Sushi",
+        "address": "15 Franklin Place, Rutherford, NJ 07070",
+        "latitude": 40.827979175828,
+        "longitude": -74.104812972414
+      }
+    }
+  ]
+}

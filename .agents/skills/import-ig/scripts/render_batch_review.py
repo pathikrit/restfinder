@@ -1,173 +1,80 @@
-#!/usr/bin/env python3
-"""Render a consolidated, pre-import Markdown review from social-post drafts."""
-
-from __future__ import annotations
-
+"""Render a reviewed source inventory; read-only, never imports or approves."""
 import argparse
+import hashlib
 import json
+from collections import Counter
 from pathlib import Path
-from urllib.parse import urlparse
+
+from restfinder.matching import TYPE_PRIORITY
+from restfinder.social_video import inspect_draft, validate_draft
 
 
-def parse_lines(value: str) -> set[int]:
-    return {int(item) for item in value.split(",") if item.strip()}
+def render(inventory):
+    sections, sources, paths = [], [], []
+    for item in sorted(inventory, key=lambda row: row['line']):
+        entry = dict(item)
+        body = [f"## {item['line']}. {item['url']}", item.get('reason', '')]
+        selected = []
+        if item.get('draft'):
+            path = Path(item['draft']).resolve()
+            raw = path.read_bytes()
+            draft = json.loads(raw)
+            selected = [v for v in draft['venues'] if v.get('selected', True)]
+            if item['classification'] == 'ready':
+                if not item.get('reviewed') or not selected:
+                    raise ValueError(f"Source {item['line']} is not a reviewed nonempty draft")
+                if any(v['resolution']['status'] not in ('matched', 'fallback') for v in selected):
+                    raise ValueError(f"Source {item['line']} has unresolved selected venues")
+                validate_draft(draft)
+                paths.append(str(path))
+            entry.update(draft=str(path), sha256=hashlib.sha256(raw).hexdigest())
+            body += [f"Status: {item['classification']}. Selected venues: {len(selected)}. Media items: {draft.get('media_item_count', 'unknown')}.", inspect_draft(draft)]
+            for venue in draft['venues']:
+                resolution = venue['resolution']
+                proposed, current = venue.get('type'), resolution.get('current_type')
+                if not venue.get('selected', True):
+                    action = 'Excluded; no import action.'
+                elif resolution['status'] == 'fallback':
+                    action = f'Upsert fallback as {proposed}; add source reference.'
+                elif TYPE_PRIORITY.get(current, 0) >= TYPE_PRIORITY.get(proposed, 0):
+                    action = f'Keep {current}; add source reference.'
+                else:
+                    action = f'Set type {current or "unset"} → {proposed}; add source reference.'
+                body += [f"**{venue['name']}** — {action}"]
+                if resolution.get('latitude') is not None:
+                    body += [f"Coordinates: {resolution['latitude']}, {resolution['longitude']}; {resolution.get('geocoder', 'reviewed')}."]
+                for evidence in venue.get('evidence', []):
+                    body.append(f"- {evidence.get('kind', 'evidence')}: {evidence.get('text', '')}")
+                for note in (venue.get('review_note'), resolution.get('review_note')):
+                    if note:
+                        body.append('Review note: ' + note)
+                if resolution.get('resolution_sources'):
+                    body.append('Resolution sources: ' + ', '.join(resolution['resolution_sources']))
+        else:
+            body += ['Status: ' + item['classification']]
+        if item.get('restaurants'):
+            body += ['Existing restaurants: ' + ', '.join(f"{r['name']} ({r['restaurant_id']})" for r in item['restaurants'])]
+        entry['selected_rows'] = len(selected)
+        sources.append(entry)
+        sections.append('\n\n'.join(filter(None, body)))
+    counts = dict(sorted(Counter(s['classification'] for s in sources).items()))
+    rows = sum(s['selected_rows'] for s in sources if s['classification'] == 'ready')
+    summary = {'approved': False, 'ready_draft_count': len(paths), 'selected_row_count': rows,
+               'counts': counts, 'candidate_paths': paths, 'sources': sources}
+    header = ['# Restaurant import review',
+              f'{len(sources)} sources. Approval covers {len(paths)} ready drafts and {rows} selected source–venue rows.',
+              'No new restaurant imports have been approved by this artifact. Completed analysis metadata is stored separately.',
+              'Counts: ' + ', '.join(f'{k}: {v}' for k, v in counts.items())]
+    return '\n\n'.join(header + sections) + '\n', summary
 
 
-def escape(value: object) -> str:
-    return str(value or "").replace("|", "\\|").replace("\n", " ")
-
-
-def post_id(url: str) -> str:
-    parts = [part for part in urlparse(url).path.split("/") if part]
-    if not parts:
-        raise ValueError(f"URL has no post ID: {url}")
-    return parts[-1]
-
-
-def render(
-    inventory: Path,
-    draft_directory: Path,
-    *,
-    existing_lines: set[int],
-    excluded_lines: set[int],
-) -> str:
-    urls = [line.strip() for line in inventory.read_text().splitlines() if line.strip()]
-    rows: list[str] = []
-    missing: list[tuple[int, str]] = []
-    existing: list[tuple[int, str]] = []
-    excluded: list[tuple[int, str]] = []
-    excluded_venue_rows: list[str] = []
-    fallback_ids: set[str] = set()
-    draft_count = selected_count = fallback_count = 0
-
-    for line_number, url in enumerate(urls, 1):
-        if line_number in existing_lines:
-            existing.append((line_number, url))
-            continue
-        draft_path = draft_directory / f"instagram-{post_id(url)}.json"
-        if not draft_path.exists():
-            missing.append((line_number, url))
-            continue
-        payload = json.loads(draft_path.read_text())
-        selected = [venue for venue in payload["venues"] if venue.get("selected", True)]
-        for venue in payload["venues"]:
-            if venue.get("selected", True):
-                continue
-            resolution = venue.get("resolution") or {}
-            excluded_venue_rows.append(
-                "| "
-                + " | ".join(
-                    escape(value)
-                    for value in (
-                        f"{line_number}. {url}",
-                        venue.get("name"),
-                        resolution.get("status"),
-                        resolution.get("address") or venue.get("address") or "",
-                    )
-                )
-                + " |"
-            )
-        if line_number in excluded_lines or not selected:
-            excluded.append((line_number, url))
-            continue
-        draft_count += 1
-        selected_count += len(selected)
-        for venue_index, venue in enumerate(selected, 1):
-            resolution = venue["resolution"]
-            if resolution["status"] == "fallback":
-                fallback_count += 1
-                fallback_ids.add(resolution["fallback_id"])
-                action = f"fallback `{resolution['fallback_id']}`"
-            else:
-                action = f"match `{resolution['restaurant_id']}`"
-            proposed_type = venue["type"]
-            current_type = resolution.get("current_type")
-            type_text = (
-                f"{current_type} → {proposed_type}"
-                if current_type and current_type != proposed_type
-                else proposed_type
-            )
-            address = resolution.get("address") or venue.get("address") or ""
-            source_label = f"{line_number}. {url}" if venue_index == 1 else ""
-            rows.append(
-                "| "
-                + " | ".join(
-                    escape(value)
-                    for value in (
-                        source_label,
-                        venue.get("rank") or venue_index,
-                        venue.get("name"),
-                        type_text,
-                        action,
-                        address,
-                    )
-                )
-                + " |"
-            )
-
-    lines = [
-        "# RestFinder social-post batch review",
-        "",
-        f"- Supplied URLs: {len(urls)}",
-        f"- Importable drafts: {draft_count}",
-        f"- Selected venue rows: {selected_count}",
-        f"- Proposed fallback rows: {fallback_count}",
-        f"- Unique fallback venues: {len(fallback_ids)}",
-        f"- Existing sources skipped: {len(existing)}",
-        f"- Excluded reviewed sources: {len(excluded)}",
-        f"- Excluded venue rows: {len(excluded_venue_rows)}",
-        f"- Sources without a draft: {len(missing)}",
-        "",
-        "No database writes have been authorized by this review artifact.",
-        "",
-        "## Importable sources",
-        "",
-        "| Source | # | Venue | Type | Proposed action | Address |",
-        "|---|---:|---|---|---|---|",
-        *rows,
-        "",
-        "## Existing sources skipped",
-        "",
-        *[f"- {line}. {url}" for line, url in existing],
-        "",
-        "## Reviewed sources excluded",
-        "",
-        *[f"- {line}. {url}" for line, url in excluded],
-        "",
-        "## Excluded venue rows",
-        "",
-        "| Source | Venue | Prior resolution | Address |",
-        "|---|---|---|---|",
-        *excluded_venue_rows,
-        "",
-        "## Sources without a draft",
-        "",
-        *[
-            f"- {line}. {url} — analysis failed, timed out, or public media was unavailable"
-            for line, url in missing
-        ],
-        "",
-    ]
-    return "\n".join(lines)
-
-
-def main() -> None:
+if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("inventory", type=Path)
-    parser.add_argument("--draft-directory", type=Path, required=True)
-    parser.add_argument("--existing-lines", default="")
-    parser.add_argument("--excluded-lines", default="")
-    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument('inventory', type=Path, help='JSON source list: line, url, classification, optional reviewed/draft/reason/restaurants')
+    parser.add_argument('--output', required=True, type=Path, help='Output filename stem for Markdown and JSON')
     args = parser.parse_args()
-    output = render(
-        args.inventory,
-        args.draft_directory,
-        existing_lines=parse_lines(args.existing_lines),
-        excluded_lines=parse_lines(args.excluded_lines),
-    )
+    markdown, summary = render(json.loads(args.inventory.read_text()))
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(output)
-
-
-if __name__ == "__main__":
-    main()
+    args.output.with_suffix('.md').write_text(markdown)
+    args.output.with_suffix('.json').write_text(json.dumps(summary, indent=2, ensure_ascii=False) + '\n')
+    print(json.dumps({k: v for k, v in summary.items() if k not in ('sources', 'candidate_paths')}))

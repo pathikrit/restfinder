@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@chewyorkcity/video/7672151078028299551",
+  "added_at": "2026-12-18T17:14:56.853838Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50184471",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50185158",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50184909",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50185497",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50190833",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50189089",
+      "type": "Restaurant"
+    }
+  ]
+}

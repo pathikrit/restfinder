@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@allegrasbeli/video/7689156622165216542",
+  "added_at": "2026-12-18T17:13:13.820895Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:fe0b0a526dc9336bcc1c",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "YŪGIN",
+        "address": "767 Fifth Avenue, 37th Floor, New York, NY 10153",
+        "latitude": 40.764013475174,
+        "longitude": -73.973188985807
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50075411",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50120389",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50002265",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50044153",
+      "type": "Restaurant"
+    }
+  ]
+}

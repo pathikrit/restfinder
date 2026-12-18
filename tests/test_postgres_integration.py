@@ -15,6 +15,8 @@ from restfinder.social_video import (
     fallback_id as social_fallback_id,
     import_manifest,
     source_import_status,
+    record_reviewed_source,
+    invalidate_source_analysis,
 )
 
 
@@ -42,13 +44,13 @@ def clean_database():
         pytest.fail("TEST_DATABASE_URL must point to a visibly named test database")
     with psycopg.connect(TEST_DATABASE_URL) as connection:
         connection.execute(
-            "TRUNCATE enrichment_runs, restaurant_enrichments, restaurant_aliases, "
+            "TRUNCATE social_post_analyses, enrichment_runs, restaurant_enrichments, restaurant_aliases, "
             "restaurant_references, restaurants RESTART IDENTITY"
         )
     yield
     with psycopg.connect(TEST_DATABASE_URL) as connection:
         connection.execute(
-            "TRUNCATE enrichment_runs, restaurant_enrichments, restaurant_aliases, "
+            "TRUNCATE social_post_analyses, enrichment_runs, restaurant_enrichments, restaurant_aliases, "
             "restaurant_references, restaurants RESTART IDENTITY"
         )
 
@@ -518,3 +520,56 @@ def test_legacy_import_uses_master_id_and_tags_atlas_obscura():
             "SELECT count(*) FROM restaurant_references WHERE restaurant_id = %s",
             (master.id,),
         ).fetchone()[0] == 2
+
+
+def test_completed_zero_result_source_survives_without_references():
+    url = "https://www.instagram.com/example/p/CompletedZero/"
+    record_reviewed_source(url, connection_url=TEST_DATABASE_URL, reason="all slides reviewed: no restaurants")
+    result = source_import_status("https://www.instagram.com/p/CompletedZero/", connection_url=TEST_DATABASE_URL)
+    assert result["parsed"] is True
+    assert result["imported"] is False
+    assert result["result_count"] == 0
+    assert result["draft"]["venues"] == []
+    record_reviewed_source(url, connection_url=TEST_DATABASE_URL, reason="complete review")
+    with psycopg.connect(TEST_DATABASE_URL) as connection:
+        assert connection.execute("SELECT count(*) FROM social_post_analyses").fetchone()[0] == 1
+
+
+def test_completed_source_identity_ignores_tiktok_creator():
+    record_reviewed_source("https://www.tiktok.com/@old/photo/123456789", connection_url=TEST_DATABASE_URL, reason="complete review")
+    result = source_import_status("https://www.tiktok.com/@new/photo/123456789", connection_url=TEST_DATABASE_URL)
+    assert result["parsed"] is True
+    assert result["result_count"] == 0
+
+
+def test_tiktok_reference_status_ignores_creator_and_media_kind():
+    now = datetime(2026, 12, 18, tzinfo=timezone.utc)
+    master = row(891, name="Existing Spot")
+    upsert_snapshot([master], connection_url=TEST_DATABASE_URL, observed_at=now)
+    reference = "https://www.tiktok.com/@old/video/987654321"
+    import_manifest({"schema_version": 1, "reference": reference,
+                     "added_at": now.isoformat(),
+                     "restaurants": [{"restaurant_id": master.id, "type": "Restaurant"}]},
+                    connection_url=TEST_DATABASE_URL,
+                    draft={"reference": reference, "venues": [
+                        {"name": "Existing Spot", "selected": True},
+                        {"name": "Excluded Spot", "selected": False},
+                    ]})
+    result = source_import_status("https://www.tiktok.com/@new/photo/987654321", connection_url=TEST_DATABASE_URL)
+    assert result["parsed"] is True
+    assert result["imported"] is True
+    assert result["restaurants"][0]["restaurant_id"] == master.id
+    assert result["result_count"] == 2
+    assert len(result["draft"]["venues"]) == 2
+
+
+def test_incomplete_analysis_retains_evidence_and_is_not_reused():
+    url = "https://www.instagram.com/reel/Incomplete/"
+    record_reviewed_source(url, connection_url=TEST_DATABASE_URL, reason="complete")
+    invalidate_source_analysis(url, connection_url=TEST_DATABASE_URL, reason="video tail was omitted")
+    status = source_import_status(url, connection_url=TEST_DATABASE_URL)
+    assert status["parsed"] is False
+    assert status["draft"]["venues"] == []
+    assert status["reason"] == "video tail was omitted"
+    record_reviewed_source(url, connection_url=TEST_DATABASE_URL, reason="complete retry")
+    assert source_import_status(url, connection_url=TEST_DATABASE_URL)["parsed"] is True

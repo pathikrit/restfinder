@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@aahrtshop/video/7677981216364055822",
+  "added_at": "2026-12-18T17:14:25.257598Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50147969",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50178167",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50160740",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50099483",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50188560",
+      "type": "Coffee Shops"
+    }
+  ]
+}

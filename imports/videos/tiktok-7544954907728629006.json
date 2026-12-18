@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@jamie.nyc1/photo/7544954907728629006",
+  "added_at": "2026-12-18T17:17:45.486799Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40577007",
+      "type": "Restaurant"
+    }
+  ]
+}

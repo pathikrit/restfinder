@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@prestonspatio/video/7702185007439252749",
+  "added_at": "2026-12-18T17:12:45.132718Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:92ba98f662455a4ed86a",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Butterfish Sushi",
+        "address": "15 Franklin Pl, Rutherford, NJ 07070",
+        "latitude": 40.827979175828,
+        "longitude": -74.104812972414
+      }
+    }
+  ]
+}

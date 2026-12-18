@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@humdingersnj/video/7225710063493713195",
+  "added_at": "2026-12-18T17:17:12.485939Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:daf2f76e7b3f0696146b",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Humdingers",
+        "address": "64 East Midland Ave, Paramus, NJ 07652",
+        "latitude": 40.94557,
+        "longitude": -74.06848
+      }
+    }
+  ]
+}

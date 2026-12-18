@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@nycfoodspy/photo/7358877742441467144",
+  "added_at": "2026-12-18T17:19:23.214639Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:41574774",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40383464",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50076500",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50008323",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "social_video:a661946eb6284faeb4b5",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Lechonera La Piraña",
+        "address": "766 E 152nd St, Bronx, NY 10455",
+        "latitude": 40.815670726494,
+        "longitude": -73.906586867987
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50050375",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50132758",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50112111",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50127488",
+      "type": "Restaurant"
+    }
+  ]
+}

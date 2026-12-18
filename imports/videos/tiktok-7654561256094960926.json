@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@casagrima/photo/7654561256094960926",
+  "added_at": "2026-12-18T17:15:06.344233Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50149505",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50112111",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50119824",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40383464",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50037844",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50159268",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50076500",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50164928",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50142447",
+      "type": "Restaurant"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@hunter_traveler/video/7265359041264717102",
+  "added_at": "2026-12-18T17:16:40.249377Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:dba00430d40f7dab6d3b",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Matisse 167 (formerly Café Matisse)",
+        "address": "167 Park Avenue, Rutherford, NJ 07070",
+        "latitude": 40.825392883006,
+        "longitude": -74.109062955043
+      }
+    }
+  ]
+}

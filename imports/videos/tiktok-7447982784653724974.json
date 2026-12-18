@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@ohhowcivilized/video/7447982784653724974",
+  "added_at": "2026-12-18T17:18:39.359060Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50134936",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50051532",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50054273",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50162854",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50000233",
+      "type": "Restaurant"
+    }
+  ]
+}

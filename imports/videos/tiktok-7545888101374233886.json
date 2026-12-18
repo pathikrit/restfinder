@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@alangabay/video/7545888101374233886",
+  "added_at": "2026-12-18T17:17:43.355303Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50083590",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40575863",
+      "type": "Fast Food"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41718160",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40576044",
+      "type": "Restaurant"
+    }
+  ]
+}

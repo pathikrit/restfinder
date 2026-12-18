@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@thequeenfoodie/video/7275065917669723434",
+  "added_at": "2026-12-18T17:16:09.725228Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50135778",
+      "type": "Restaurant"
+    }
+  ]
+}

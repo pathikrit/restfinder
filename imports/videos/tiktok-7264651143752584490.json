@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@partea.nyc/video/7264651143752584490",
+  "added_at": "2026-12-18T17:16:36.729659Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50134246",
+      "type": "Restaurant"
+    }
+  ]
+}

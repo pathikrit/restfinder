@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@jeremyjacobowitz/video/7262078126627278123",
+  "added_at": "2026-12-18T17:16:53.999455Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50129797",
+      "type": "Fast Food"
+    }
+  ]
+}

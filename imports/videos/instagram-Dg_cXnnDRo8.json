@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/p/Dg_cXnnDRo8/",
+  "added_at": "2026-12-18T17:19:47.953126Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50002484",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "social_video:d3bd7d6a6015b40a9267",
+      "type": "Coffee Shops",
+      "fallback": {
+        "name": "Barzakh Café",
+        "address": "467 Lincoln Place, Brooklyn, NY",
+        "latitude": 40.672322,
+        "longitude": -73.96061
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50139440",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "social_video:4e7a1dbc430837553e57",
+      "type": "Bars",
+      "fallback": {
+        "name": "Eden",
+        "address": "20 West 36th Street, New York, NY 10018",
+        "latitude": 40.750049,
+        "longitude": -73.984967
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50151144",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50156306",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50060161",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50136569",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "social_video:61487826d9e61c9e2a77",
+      "type": "Coffee Shops",
+      "fallback": {
+        "name": "Kaafi — Lower East Side",
+        "address": "109 Ludlow St, New York, NY 10002",
+        "latitude": 40.719417,
+        "longitude": -73.988935
+      }
+    },
+    {
+      "restaurant_id": "social_video:dcce7a54c6b6cebb589a",
+      "type": "Bars",
+      "fallback": {
+        "name": "Nexo NYC",
+        "address": "29 W 36th St, New York, NY 10018",
+        "latitude": 40.750586,
+        "longitude": -73.985105
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50111347",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50089448",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50132557",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50112921",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50054749",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "kmz:ricks-list:a41bcf90189a475f19e3",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50126105",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "social_video:5a808536c1cb2c6c57b8",
+      "type": "Bars",
+      "fallback": {
+        "name": "The Wood Shop",
+        "address": "21A Meadow Street, Brooklyn, NY 11206",
+        "latitude": 40.710794,
+        "longitude": -73.937147
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41134842",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "social_video:129719691a08750df59e",
+      "type": "Bars",
+      "fallback": {
+        "name": "Whisper Room",
+        "address": "635 W 50th St, New York, NY 10019",
+        "latitude": 40.76677,
+        "longitude": -73.99578
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50115781",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "social_video:b514421f43f80e1cf9b8",
+      "type": "Coffee Shops",
+      "fallback": {
+        "name": "Barah Cafe",
+        "address": "335 East27th Street, New York, NY 10016",
+        "latitude": 40.739558493485,
+        "longitude": -73.977038424016
+      }
+    }
+  ]
+}

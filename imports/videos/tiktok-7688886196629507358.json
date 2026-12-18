@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@foodfindsryan/video/7688886196629507358",
+  "added_at": "2026-12-18T17:13:40.616311Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50080210",
+      "type": "Restaurant"
+    }
+  ]
+}

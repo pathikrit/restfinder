@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@rayy_baybay/photo/7345621364105153835",
+  "added_at": "2026-12-18T17:17:18.392847Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50058113",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50097986",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50073099",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50109831",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50115350",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50039842",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50069883",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50106204",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50001456",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50101068",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50064279",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50046008",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50124278",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50146936",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50050375",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50130406",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50131548",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50113224",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50051395",
+      "type": "Restaurant"
+    }
+  ]
+}

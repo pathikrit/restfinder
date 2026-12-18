@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@groceryoung/video/7712945491897568542",
+  "added_at": "2026-12-18T17:11:38.780537Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50124567",
+      "type": "Restaurant"
+    }
+  ]
+}

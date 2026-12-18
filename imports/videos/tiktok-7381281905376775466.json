@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@wolfie_night_life/photo/7381281905376775466",
+  "added_at": "2026-12-18T17:18:57.499937Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:41159801",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50125788",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50092722",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50137061",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50105264",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50131495",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50128981",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50087656",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50126034",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50126938",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50102232",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40577007",
+      "type": "Restaurant"
+    }
+  ]
+}

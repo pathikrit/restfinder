@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@hungryandfunny123/photo/7554201404085259551",
+  "added_at": "2026-12-18T17:17:35.860616Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50120389",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40726517",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50002265",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50084224",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50138449",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50110096",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50128979",
+      "type": "Restaurant"
+    }
+  ]
+}

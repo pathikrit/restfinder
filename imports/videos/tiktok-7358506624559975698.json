@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@nycfoodspy/photo/7358506624559975698",
+  "added_at": "2026-12-18T17:19:27.137365Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50000989",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50115687",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50115350",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50122721",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50164846",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50067953",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50034287",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50073970",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40562839",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50136082",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40998983",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50121830",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50140956",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50140490",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50113653",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50051433",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50048838",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50114438",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50051129",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50036360",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41664978",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50136151",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40665065",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50146636",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50124029",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50151226",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50126499",
+      "type": "Restaurant"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@jeffreyinnyc/video/7272032222595550507",
+  "added_at": "2026-12-18T17:16:20.096433Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50110819",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41511427",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50177568",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50099859",
+      "type": "Dessert"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@njdotcom/video/7276094021888511274",
+  "added_at": "2026-12-18T17:16:03.791247Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:093e97de553a5405dc16",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Stone House at Stirling Ridge",
+        "address": "50 Stirling Road, Warren, NJ 07059",
+        "latitude": 40.643254514152,
+        "longitude": -74.470988677103
+      }
+    }
+  ]
+}

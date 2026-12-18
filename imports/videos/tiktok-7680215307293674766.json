@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@nomadjeffy/video/7680215307293674766",
+  "added_at": "2026-12-18T17:14:43.091761Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50169121",
+      "type": "Restaurant"
+    }
+  ]
+}

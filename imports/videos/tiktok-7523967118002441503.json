@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@club.raisin/photo/7523967118002441503",
+  "added_at": "2026-12-18T17:18:11.966882Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40891446",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50161404",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50108910",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50130554",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50161292",
+      "type": "Bars"
+    }
+  ]
+}

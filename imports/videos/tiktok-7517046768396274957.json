@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@yugenmag/photo/7517046768396274957",
+  "added_at": "2026-12-18T17:18:23.483867Z",
+  "restaurants": [
+    {
+      "restaurant_id": "kmz:ricks-list:74558d5b6a6c76c8f22b",
+      "type": "Hidden / Speakeasy"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50083194",
+      "type": "Hidden / Speakeasy"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50071057",
+      "type": "Hidden / Speakeasy"
+    },
+    {
+      "restaurant_id": "kmz:ricks-list:2e85ddc3df455930bff0",
+      "type": "Hidden / Speakeasy"
+    }
+  ]
+}

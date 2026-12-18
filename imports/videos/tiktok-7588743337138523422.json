@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@roslynwertheimer/photo/7588743337138523422",
+  "added_at": "2026-12-18T17:15:29.782085Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:d6aae0a4cfd8a8e1deb7",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Amore Pizzeria & Italian Kitchen",
+        "address": "1 Kent Place, Armonk, NY 10504",
+        "latitude": 41.124971,
+        "longitude": -73.714877
+      }
+    },
+    {
+      "restaurant_id": "social_video:f05c5af9262a9f617979",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "BLD Diner",
+        "address": "2399 Boston Post Road, Larchmont, NY 10538",
+        "latitude": 40.922686,
+        "longitude": -73.761852
+      }
+    },
+    {
+      "restaurant_id": "social_video:c931309481e3cba6ddc3",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Bistro de Ville",
+        "address": "185 Summerfield St, Scarsdale, NY 10583",
+        "latitude": 40.97729333318,
+        "longitude": -73.804018160325
+      }
+    },
+    {
+      "restaurant_id": "social_video:924ae0084e65e9bd22f3",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Bridge View Tavern",
+        "address": "226 Beekman Avenue, Sleepy Hollow, NY 10591",
+        "latitude": 41.082355,
+        "longitude": -73.868014
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40377789",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "social_video:4f5277e0137803cd5d24",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Colony Grill",
+        "address": "35 Abendroth Ave, Port Chester, NY 10573",
+        "latitude": 41.001047040839,
+        "longitude": -73.661988317226
+      }
+    },
+    {
+      "restaurant_id": "social_video:9aa8ad6449f724b7562f",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Eastchester Fish Gourmet",
+        "address": "837 White Plains Rd, Scarsdale, NY 10583",
+        "latitude": 40.976613115148,
+        "longitude": -73.802635630696
+      }
+    },
+    {
+      "restaurant_id": "social_video:1bea1d3c1952a2e1dd8e",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Frank Pepe Pizzeria Napoletana",
+        "address": "64 High Ridge Rd, Stamford, CT 06905",
+        "latitude": 41.0731946,
+        "longitude": -73.5495038
+      }
+    },
+    {
+      "restaurant_id": "social_video:6bbfcf9555edfe2a1c7d",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Harvest on Hudson",
+        "address": "1 River Street, Hastings-on-Hudson, NY 10706",
+        "latitude": 40.993299,
+        "longitude": -73.884797
+      }
+    },
+    {
+      "restaurant_id": "social_video:83e3bc9ae138a0721990",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Lilly's",
+        "address": "169 Mamaroneck Avenue, White Plains, NY 10601",
+        "latitude": 41.028554825377,
+        "longitude": -73.764973561577
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50152150",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "social_video:4ceee009aa45485c6826",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "social_video:29ca94022222101af0ec",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "O Mandarin",
+        "address": "361 N Central Ave, Hartsdale, NY 10530",
+        "latitude": 41.022963615017,
+        "longitude": -73.794214578883
+      }
+    },
+    {
+      "restaurant_id": "social_video:70b3b95151be3655c6a0",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Pubstreet",
+        "address": "20 Wheeler Avenue, Pleasantville, NY 10570",
+        "latitude": 41.134845892423,
+        "longitude": -73.792192719161
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50137148",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "social_video:2eecc4086df8c5f9e772",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Rocky’s Millwood Deli",
+        "address": "235 Saw Mill River Rd, Millwood, NY 10546",
+        "latitude": 41.188404,
+        "longitude": -73.803085
+      }
+    },
+    {
+      "restaurant_id": "social_video:82098a9521f21104b9b3",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Salsa Picante",
+        "address": "110 Adee St, Port Chester, NY 10573",
+        "latitude": 41.001675883998,
+        "longitude": -73.662640448389
+      }
+    },
+    {
+      "restaurant_id": "social_video:394cf5884afef098b793",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "The Beehive",
+        "address": "30 Old Route 22, Armonk, NY 10504",
+        "latitude": 41.116610799186,
+        "longitude": -73.720314298972
+      }
+    },
+    {
+      "restaurant_id": "social_video:49148842080f085c0de3",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "The Taco Project Stamford",
+        "address": "1111 High Ridge Rd, Stamford, CT 06905",
+        "latitude": 41.108742961732,
+        "longitude": -73.547326280399
+      }
+    },
+    {
+      "restaurant_id": "social_video:eef6a50629c1120f18ba",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Trattoria Vivolo",
+        "address": "301 Halstead Ave, Harrison, NY 10528",
+        "latitude": 40.966502,
+        "longitude": -73.716451
+      }
+    },
+    {
+      "restaurant_id": "social_video:4c89b344a7fd4f7785e2",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "VEGA Mexican Cuisine",
+        "address": "189 E Hartsdale Ave, Hartsdale, NY 10530",
+        "latitude": 41.012884971853,
+        "longitude": -73.79622479796
+      }
+    },
+    {
+      "restaurant_id": "social_video:031d36ef557714004527",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Vietnam's Central",
+        "address": "694 Central Park Avenue, Scarsdale, NY 10583",
+        "latitude": 40.998797466653,
+        "longitude": -73.815827213362
+      }
+    },
+    {
+      "restaurant_id": "social_video:0f3e8465de6e22493d56",
+      "type": "Bars",
+      "fallback": {
+        "name": "Wolf & Warrior Brewing Company",
+        "address": "195 E Post Rd, White Plains, NY 10601",
+        "latitude": 41.029764200958,
+        "longitude": -73.764037697716
+      }
+    },
+    {
+      "restaurant_id": "social_video:b134049b03ad8c450149",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Zero Otto Nove",
+        "address": "55 Old Route 22, Armonk, NY 10504",
+        "latitude": 41.119320936687,
+        "longitude": -73.718137197511
+      }
+    }
+  ]
+}

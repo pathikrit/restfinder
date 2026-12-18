@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@britt_lam/video/7531886740328418574",
+  "added_at": "2026-12-18T17:18:15.929875Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50183361",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "social_video:d1391eb7e08f9b2b7f93",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Economy Candy",
+        "address": "108 Rivington Street, New York, NY 10002",
+        "latitude": 40.719993853073,
+        "longitude": -73.987872181533
+      }
+    }
+  ]
+}

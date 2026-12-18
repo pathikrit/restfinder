@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@data_over_drama/video/7584271267679718687",
+  "added_at": "2026-12-18T17:15:37.041381Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50152630",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50114248",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "social_video:96e5958b6e798779a8bb",
+      "type": "Hidden / Speakeasy",
+      "fallback": {
+        "name": "Bill's Place",
+        "address": "148 W 133rd St, New York, NY 10030",
+        "latitude": 40.813405,
+        "longitude": -73.943625
+      }
+    }
+  ]
+}

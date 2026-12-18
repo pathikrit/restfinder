@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@comfyspots_/photo/7339984918920957227",
+  "added_at": "2026-12-18T17:17:22.690284Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:3e2d520dce6bf5d0ca25",
+      "type": "Coffee Shops",
+      "fallback": {
+        "name": "Prep Coffee",
+        "address": "3996 County Road 516, Matawan, NJ 07747",
+        "latitude": 40.4050073,
+        "longitude": -74.2878494
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@thekatieromero/video/7262921041490758958",
+  "added_at": "2026-12-18T17:16:50.415690Z",
+  "restaurants": [
+    {
+      "restaurant_id": "kmz:ricks-list:b8e6afe8830df733b7fa",
+      "type": "Restaurant"
+    }
+  ]
+}

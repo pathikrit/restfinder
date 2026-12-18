@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@house_of_nyc/photo/7647293910569585934",
+  "added_at": "2026-12-18T17:15:04.493475Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50036029",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50047795",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40397642",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "social_video:50a80fb4bf08ffba20aa",
+      "type": "Bars",
+      "fallback": {
+        "name": "The Sultan Room",
+        "address": "234 Starr Street, Brooklyn, NY11237",
+        "latitude": 40.705411232238696,
+        "longitude": -73.92246885225178
+      }
+    }
+  ]
+}

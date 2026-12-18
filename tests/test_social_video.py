@@ -246,6 +246,33 @@ def test_choose_existing_match_leaves_duplicate_permits_ambiguous_without_coordi
     assert len(match["alternatives"]) == 2
 
 
+def test_matching_keeps_canonical_identity_without_coordinates():
+    from dataclasses import replace
+
+    canonical = replace(restaurant("nyc_dohmh:1"), latitude=None, longitude=None)
+    external = restaurant("social_video:1", source="social_video", current=False)
+    candidate = {"candidate_id": "candidate:1", "name": "Cafe China"}
+    match = choose_existing_match(candidate, [canonical, external])
+    assert match["restaurant_id"] == canonical.id
+
+    # A fuzzy coordinate search must not pass missing coordinates to distance math.
+    candidate["name"] = "Cafe China Restaurant"
+    assert choose_existing_match(candidate, [canonical], coordinates=(40.75, -73.98)) is None
+
+
+def test_missing_coordinates_do_not_hide_duplicate_canonical_permits():
+    from dataclasses import replace
+
+    rows = [replace(restaurant(f"nyc_dohmh:{i}"), latitude=None) for i in range(2)]
+    match = choose_existing_match(
+        {"candidate_id": "candidate:1", "name": "Cafe China"},
+        rows,
+        coordinates=(40.75, -73.98),
+    )
+    assert match["status"] == "ambiguous"
+    assert len(match["alternatives"]) == 2
+
+
 class GeocodeResponse:
     def raise_for_status(self):
         return None
@@ -545,3 +572,100 @@ def test_inspect_draft_displays_matches_and_fallbacks():
     assert "nyc_dohmh:1" in review
     assert "social_video:" in review
     assert "Hidden / Speakeasy" in review
+
+
+def test_analyze_reuses_zero_result_without_media_or_model(monkeypatch, tmp_path):
+    import restfinder.social_video as social
+    draft = {"schema_version": 1, "reference": "https://www.instagram.com/p/Zero/", "venues": []}
+    monkeypatch.setattr(social, "source_import_status", lambda *a, **k: {"parsed": True, "draft": draft})
+    monkeypatch.setattr(social, "download_social_media", lambda *a, **k: pytest.fail("cached source downloaded"))
+    output = social.analyze(draft["reference"], source_url=None, output=tmp_path / "draft.json", connection_url="unused", client=None, geocoder=None, video_model="unused", transcription_model="unused")
+    assert social.read_json_object(output) == draft
+
+
+@pytest.mark.parametrize("local_url,requested_url", [
+    ("https://www.instagram.com/p/Reviewed/", "https://www.instagram.com/p/Reviewed/"),
+    ("https://www.tiktok.com/@original/video/123456", "https://www.tiktok.com/@renamed/video/123456"),
+])
+def test_analyze_keeps_locally_reviewed_draft(monkeypatch, tmp_path, local_url, requested_url):
+    import restfinder.social_video as social
+    cached = {"reference": requested_url, "venues": []}
+    reviewed = {**cached, "reference": local_url, "review_note": "human correction"}
+    output = tmp_path / "draft.json"
+    social.write_json_atomic(reviewed, output)
+    monkeypatch.setattr(social, "source_import_status", lambda *a, **k: {"parsed": True, "draft": cached})
+    social.analyze(cached["reference"], source_url=None, output=output, connection_url="unused", client=None, geocoder=None, video_model="unused", transcription_model="unused")
+    assert social.read_json_object(output) == reviewed
+
+
+@pytest.mark.parametrize("url,complete,expected", [
+    ("https://www.instagram.com/reel/Video/", False, True),
+    ("https://www.tiktok.com/@test/photo/1234", False, False),
+    ("https://www.tiktok.com/@test/photo/1234", True, True),
+])
+def test_empty_extraction_is_saved_only_after_complete_media(monkeypatch, tmp_path, url, complete, expected):
+    import restfinder.social_video as social
+    monkeypatch.setattr(social, "source_import_status", lambda *a, **k: {"parsed": False})
+    media = social.MediaDownload(social.social_identity(url), None, "caption", [tmp_path / "media.jpg"])
+    monkeypatch.setattr(social, "download_social_media", lambda *a: media)
+    monkeypatch.setattr(social, "extract_audio", lambda *a: None)
+    monkeypatch.setattr(social, "extract_frames", lambda *a, **k: [])
+    monkeypatch.setattr(social, "extract_venues_with_openai", lambda *a, **k: {"theme": "other", "venues": []})
+    recorded = []
+    monkeypatch.setattr(social, "record_reviewed_source", lambda *a, **k: recorded.append(k["draft"]))
+    output = social.analyze(url, source_url=None, output=tmp_path / "draft.json", connection_url="unused", client=None, geocoder=None, video_model="unused", transcription_model="unused", complete_media=complete)
+    assert social.read_json_object(output)["venues"] == []
+    assert bool(recorded) is expected
+
+
+def test_failed_extraction_is_not_recorded(monkeypatch, tmp_path):
+    import restfinder.social_video as social
+    url = "https://www.instagram.com/reel/Failed/"
+    monkeypatch.setattr(social, "source_import_status", lambda *a, **k: {"parsed": False})
+    monkeypatch.setattr(social, "download_social_media", lambda *a: social.MediaDownload(social.social_identity(url), None, "caption", [tmp_path / "media.jpg"]))
+    monkeypatch.setattr(social, "extract_audio", lambda *a: None)
+    monkeypatch.setattr(social, "extract_frames", lambda *a, **k: [])
+    def fail(*a, **k):
+        raise TimeoutError("model timed out")
+    monkeypatch.setattr(social, "extract_venues_with_openai", fail)
+    monkeypatch.setattr(social, "record_reviewed_source", lambda *a, **k: pytest.fail("failed source recorded"))
+    with pytest.raises(TimeoutError):
+        social.analyze(url, source_url=None, output=tmp_path / "draft.json", connection_url="unused", client=None, geocoder=None, video_model="unused", transcription_model="unused")
+
+
+def test_all_carousel_images_reach_extractor(monkeypatch, tmp_path):
+    import restfinder.social_video as social
+    url = "https://www.tiktok.com/@test/photo/1234567"
+    paths = [tmp_path / f"slide-{i}.jpg" for i in range(social.MAX_FRAMES + 1)]
+    monkeypatch.setattr(social, "source_import_status", lambda *a, **k: {"parsed": False})
+    monkeypatch.setattr(social, "download_social_media", lambda *a: social.MediaDownload(social.social_identity(url), None, "caption", paths))
+    monkeypatch.setattr(social, "extract_audio", lambda *a: None)
+    monkeypatch.setattr(social, "extract_frames", lambda path, *a, **k: [(0.0, path)])
+    def extract(*a, **kwargs):
+        assert [path for _, path in kwargs["frames"]] == paths
+        return {"venues": []}
+    monkeypatch.setattr(social, "extract_venues_with_openai", extract)
+    social.analyze(url, source_url=None, output=tmp_path / "draft.json", connection_url="unused", client=None, geocoder=None, video_model="unused", transcription_model="unused")
+
+
+def test_bounded_frames_cover_end_of_long_video(tmp_path):
+    source = tmp_path / "long.mp4"
+    container = av.open(str(source), "w")
+    stream = container.add_stream("mpeg4", rate=2)
+    stream.width, stream.height, stream.pix_fmt = 160, 90, "yuv420p"
+    for index in range(40):
+        # The distinct late scene would be lost by stopping after five frames.
+        color = "white" if index < 36 else "black"
+        frame = av.VideoFrame.from_image(Image.new("RGB", (160, 90), color))
+        for packet in stream.encode(frame):
+            container.mux(packet)
+    for packet in stream.encode(None):
+        container.mux(packet)
+    container.close()
+    frames = extract_frames(source, tmp_path, interval_seconds=1, max_frames=5)
+    assert len(frames) == 5
+    assert frames[0][0] == 0
+    assert frames[-1][0] >= 18
+    assert any(8 <= timestamp <= 12 for timestamp, _ in frames)
+    with Image.open(frames[-1][1]) as last:
+        assert sum(last.getpixel((80, 45))) < 30

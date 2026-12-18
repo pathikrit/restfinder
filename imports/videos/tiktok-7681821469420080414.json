@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@extracrispyelle/video/7681821469420080414",
+  "added_at": "2026-12-18T17:14:23.474494Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50161762",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50171130",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50065499",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50145849",
+      "type": "Restaurant"
+    }
+  ]
+}

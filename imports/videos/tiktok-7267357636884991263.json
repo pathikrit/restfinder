@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@lavivienyc/video/7267357636884991263",
+  "added_at": "2026-12-18T17:16:29.501002Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50145811",
+      "type": "Restaurant"
+    }
+  ]
+}

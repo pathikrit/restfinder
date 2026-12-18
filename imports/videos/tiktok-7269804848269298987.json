@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@infatuation_nyc/video/7269804848269298987",
+  "added_at": "2026-12-18T17:16:25.899561Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50102204",
+      "type": "Restaurant"
+    }
+  ]
+}

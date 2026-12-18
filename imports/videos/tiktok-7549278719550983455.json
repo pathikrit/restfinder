@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@jjaya.m/photo/7549278719550983455",
+  "added_at": "2026-12-18T17:17:37.874245Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50147930",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50082831",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50188801",
+      "type": "Coffee Shops"
+    },
+    {
+      "restaurant_id": "social_video:3efae4ae96a8cf4fb657",
+      "type": "Coffee Shops",
+      "fallback": {
+        "name": "Paper Coffee",
+        "address": "44 West 29th Street, New York, NY10001",
+        "latitude": 40.746167,
+        "longitude": -73.989546
+      }
+    }
+  ]
+}

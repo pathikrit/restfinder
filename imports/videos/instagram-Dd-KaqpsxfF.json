@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/reel/Dd-KaqpsxfF/",
+  "added_at": "2026-12-18T15:22:28.705136Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:41151907",
+      "type": "Hidden / Speakeasy"
+    },
+    {
+      "restaurant_id": "kmz:zoo-boozes-hidden:4ec3a7448e1714d635f6",
+      "type": "Hidden / Speakeasy"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50169403",
+      "type": "Hidden / Speakeasy"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@dishingdaily_/video/7684033450927525150",
+  "added_at": "2026-12-18T17:13:55.999865Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40947919",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41611969",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50179748",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50173362",
+      "type": "Restaurant"
+    }
+  ]
+}

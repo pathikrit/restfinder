@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@eathaochows/video/7423079234962246954",
+  "added_at": "2026-12-18T17:18:43.217753Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:40203983dd537f65cabe",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Song Lai Xiang",
+        "address": "41-13 149th Pl, Flushing, NY 11355",
+        "latitude": 40.761992196071,
+        "longitude": -73.814609893242
+      }
+    }
+  ]
+}

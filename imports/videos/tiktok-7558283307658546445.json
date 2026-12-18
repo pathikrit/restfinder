@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@mastersheff/photo/7558283307658546445",
+  "added_at": "2026-12-18T17:17:33.556635Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40947919",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41574774",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50067953",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50069883",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50050375",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41718160",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50143493",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50107442",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50017938",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40829514",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50151226",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50145849",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50081437",
+      "type": "Restaurant"
+    }
+  ]
+}

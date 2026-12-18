@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@eater/photo/7516945124190883102",
+  "added_at": "2026-12-18T17:18:30.978273Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50076500",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50072570",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41598066",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50119497",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50137017",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50050375",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50003174",
+      "type": "Bars"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@adrian_caisaguano/photo/7526642520529407263",
+  "added_at": "2026-12-18T17:18:17.879413Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:74657880c60f25524d5d",
+      "type": "Bars",
+      "fallback": {
+        "name": "The Gold Room",
+        "address": "455 Madison Avenue, New York, NY10022",
+        "latitude": 40.758107248991,
+        "longitude": -73.975393238921
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50126034",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40577007",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40751835",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50158434",
+      "type": "Bars"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@caviarsnacking/video/7691427790385581342",
+  "added_at": "2026-12-18T17:12:41.861430Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:28710b25cb70f05dac35",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "bōm",
+        "address": "17 W 19th St, New York, NY 10011",
+        "latitude": 40.739843,
+        "longitude": -73.992251
+      }
+    }
+  ]
+}

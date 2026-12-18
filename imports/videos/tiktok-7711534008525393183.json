@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@daeuni_eats/video/7711534008525393183",
+  "added_at": "2026-12-18T17:12:02.689942Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:41573408",
+      "type": "Restaurant"
+    }
+  ]
+}

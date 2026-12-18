@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@taannr/video/7702604639593712927",
+  "added_at": "2026-12-18T17:12:43.423407Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:f1eb71d7428b8f4e0c76",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Some Guy's House",
+        "address": "119 McKibbin St, Unit 2, Brooklyn, NY 11206",
+        "latitude": 40.705296,
+        "longitude": -73.943319
+      }
+    }
+  ]
+}

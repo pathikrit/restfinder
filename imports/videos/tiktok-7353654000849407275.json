@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@hungry_in_nyc/photo/7353654000849407275",
+  "added_at": "2026-12-18T17:19:36.849572Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50173582",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50017853",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50108497",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40835821",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50045768",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50134414",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50132843",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50131291",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40836314",
+      "type": "Dessert"
+    },
+    {
+      "restaurant_id": "kmz:ricks-list:d8b3604117b6535903ad",
+      "type": "Fast Food"
+    },
+    {
+      "restaurant_id": "social_video:324dfe7be81caebe34cf",
+      "type": "Fast Food",
+      "fallback": {
+        "name": "Punjabi Grocery & Deli",
+        "address": "114 E 1st St, New York, NY 10009",
+        "latitude": 40.722662638527,
+        "longitude": -73.986829365739
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50106991",
+      "type": "Fast Food"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50050375",
+      "type": "Restaurant"
+    }
+  ]
+}

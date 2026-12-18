@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@chewyorkcity/photo/7327775820930583850",
+  "added_at": "2026-12-18T17:17:30Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50145467",
+      "type": "Restaurant"
+    }
+  ]
+}

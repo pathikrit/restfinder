@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@thatannette/video/7713302293344554253",
+  "added_at": "2026-12-18T17:11:58.388470Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40705931",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40562839",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40383464",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50132985",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50151226",
+      "type": "Restaurant"
+    }
+  ]
+}

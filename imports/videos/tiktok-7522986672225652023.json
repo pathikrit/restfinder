@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@aarushiseats/photo/7522986672225652023",
+  "added_at": "2026-12-18T17:18:19.841754Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50085326",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50052171",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50124278",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41532069",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41574774",
+      "type": "Restaurant"
+    }
+  ]
+}

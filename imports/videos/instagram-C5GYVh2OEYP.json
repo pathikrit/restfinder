@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/p/C5GYVh2OEYP/",
+  "added_at": "2026-12-18T15:22:56.910330Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50151969",
+      "type": "Restaurant"
+    }
+  ]
+}

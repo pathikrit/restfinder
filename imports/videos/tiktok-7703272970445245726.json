@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@adventureswithgi/video/7703272970445245726",
+  "added_at": "2026-12-18T17:12:34.674288Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:f176ced27805e1853bd5",
+      "type": "Hidden / Speakeasy",
+      "fallback": {
+        "name": "Barbam",
+        "address": "32 W 33rd St, Basement, New York, NY 10001",
+        "latitude": 40.748078,
+        "longitude": -73.986962
+      }
+    }
+  ]
+}

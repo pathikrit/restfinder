@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@eatingwithexperts/video/7679943230972022046",
+  "added_at": "2026-12-18T17:14:48.344424Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:40383464",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40665065",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40562839",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50134981",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50115687",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "social_video:2710ee36816c1b940a70",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Chef's Table at Brooklyn Fare",
+        "address": "431 West 37th Street, New York, NY 10018",
+        "latitude": 40.75618,
+        "longitude": -73.99636
+      }
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50110272",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:41664978",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50108454",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50051129",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50076500",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50152150",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50037844",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50170393",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50075411",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50139570",
+      "type": "Restaurant"
+    }
+  ]
+}

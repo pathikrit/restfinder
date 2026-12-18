@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/reel/C8CLGRZRv9D/",
+  "added_at": "2026-12-18T15:22:50.079830Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:fe80144eaef1a29d3a92",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Rod's Steak & Seafood Grille",
+        "address": "1 Convent Road, Morristown, NJ 07960",
+        "latitude": 40.7773708,
+        "longitude": -74.4453947
+      }
+    }
+  ]
+}

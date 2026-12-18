@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@sooseyes/video/7662797132520230175",
+  "added_at": "2026-12-18T17:14:18.413665Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:316b72d377c786776faa",
+      "type": "Hidden / Speakeasy",
+      "fallback": {
+        "name": "Zoo Sindang NYC",
+        "address": "44 W 37th St, New York, NY 10018",
+        "latitude": 40.750889516128,
+        "longitude": -73.984629917801
+      }
+    }
+  ]
+}

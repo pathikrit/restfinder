@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@thatannette/video/7690326594291895565",
+  "added_at": "2026-12-18T17:13:24.240928Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50107791",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50084224",
+      "type": "Hidden / Speakeasy"
+    }
+  ]
+}

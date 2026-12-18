@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@newyorknibbles/video/7708537586230299918",
+  "added_at": "2026-12-18T17:12:11.259259Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50191426",
+      "type": "Restaurant"
+    }
+  ]
+}

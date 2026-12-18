@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@adrian_caisaguano/photo/7524917350475353374",
+  "added_at": "2026-12-18T17:18:25.237648Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50114428",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50051532",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50010286",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50126034",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:40751835",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "kmz:zoo-boozes-hidden:bf80931aa6a1ddeff492",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50052110",
+      "type": "Bars"
+    }
+  ]
+}

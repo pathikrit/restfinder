@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@njdigest/video/7302432216896818474",
+  "added_at": "2026-12-18T17:19:46.112610Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:0f8cc33ed87da86dfe64",
+      "type": "Dessert",
+      "fallback": {
+        "name": "Kai Sweets",
+        "address": "595 River Road, Edgewater, NJ 07020",
+        "latitude": 40.816896596028,
+        "longitude": -73.980701233141
+      }
+    },
+    {
+      "restaurant_id": "social_video:57e90fe032886786b5f7",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Tendon Hannosuke",
+        "address": "595 River Road, Edgewater, NJ 07020",
+        "latitude": 40.816896596028,
+        "longitude": -73.980701233141
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@pauloinnyc/photo/7370125623815130410",
+  "added_at": "2026-12-18T17:19:11.694365Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50105705",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50102230",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50087656",
+      "type": "Restaurant"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50113142",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50051532",
+      "type": "Bars"
+    }
+  ]
+}

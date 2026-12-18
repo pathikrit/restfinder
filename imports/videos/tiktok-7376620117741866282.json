@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@welovenewjersey999/photo/7376620117741866282",
+  "added_at": "2026-12-18T17:19:01.977559Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:ac400ef65de53af8b6ba",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Ho-Ho-Kus Inn & Tavern",
+        "address": "1 East Franklin Turnpike, Ho-Ho-Kus, NJ 07423",
+        "latitude": 40.996517526432,
+        "longitude": -74.10796251783
+      }
+    },
+    {
+      "restaurant_id": "social_video:dea69a82fd44b9426b4d",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "The Brick House",
+        "address": "179 Godwin Avenue, Wyckoff, NJ 07481",
+        "latitude": 41.005338063,
+        "longitude": -74.159764756523
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@serhant/video/7420899640255450411",
+  "added_at": "2026-12-18T17:18:45.093605Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:463531f4c2e405598554",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Artie's",
+        "address": "15 Newark Way, Maplewood, NJ 07040",
+        "latitude": 40.718937249525,
+        "longitude": -74.257517114845
+      }
+    },
+    {
+      "restaurant_id": "social_video:78cedef2bffe2142ccb8",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Battello",
+        "address": "502 Washington Boulevard, Jersey City, NJ 07310",
+        "latitude": 40.73262073409,
+        "longitude": -74.033859676278
+      }
+    },
+    {
+      "restaurant_id": "social_video:7c50982a51832324f9a5",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Rails Steakhouse",
+        "address": "10 Whitehall Road, Towaco, NJ 07082",
+        "latitude": 40.921870861075,
+        "longitude": -74.344216316801
+      }
+    },
+    {
+      "restaurant_id": "social_video:523a148eec6d243932f4",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Lokal",
+        "address": "2 2nd Street, Jersey City, NJ 07302",
+        "latitude": 40.72131059926,
+        "longitude": -74.031667211959
+      }
+    },
+    {
+      "restaurant_id": "social_video:83abc2d9f629e4d5e738",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Renato's Pizza Masters",
+        "address": "276 Central Avenue, Jersey City, NJ 07307",
+        "latitude": 40.74423162739,
+        "longitude": -74.050477240607
+      }
+    },
+    {
+      "restaurant_id": "social_video:a6f27bf480565709c763",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "The River Palm Terrace",
+        "address": "1416 River Road, Edgewater, NJ 07020",
+        "latitude": 40.842571418684,
+        "longitude": -73.968742163696
+      }
+    },
+    {
+      "restaurant_id": "social_video:ae7fe7c57d3f1be42a9a",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Lanni's Cucina Verace Italiana",
+        "address": "645 Main Street, Sparkill, NY 10976",
+        "latitude": 41.02980794834,
+        "longitude": -73.928294602889
+      }
+    }
+  ]
+}

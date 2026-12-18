@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/reel/Dd4jJm1TpnD/",
+  "added_at": "2026-12-18T15:22:32.637139Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:9d50bf9708248cfd2ce7",
+      "type": "Bars",
+      "fallback": {
+        "name": "Little Big",
+        "address": "40 Clinton St, New York, NY 10002",
+        "latitude": 40.719818,
+        "longitude": -73.984431
+      }
+    }
+  ]
+}

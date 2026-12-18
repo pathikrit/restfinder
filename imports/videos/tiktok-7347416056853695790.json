@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@traveleen_gurl/video/7347416056853695790",
+  "added_at": "2026-12-18T17:19:40.912707Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:06ce89ea37c85116cf20",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Bukhara Grill",
+        "address": "37 Chestnut Street, Ridgewood, NJ",
+        "latitude": 40.980546600671,
+        "longitude": -74.119045611422
+      }
+    }
+  ]
+}

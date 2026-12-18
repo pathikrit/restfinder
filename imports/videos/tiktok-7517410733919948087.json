@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@chobanikayak/photo/7517410733919948087",
+  "added_at": "2026-12-18T17:18:29.217207Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50161404",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "nyc_dohmh:50148830",
+      "type": "Bars"
+    },
+    {
+      "restaurant_id": "kmz:zoo-boozes-hidden:24c3d3ef0c0e224ab850",
+      "type": "Bars"
+    }
+  ]
+}

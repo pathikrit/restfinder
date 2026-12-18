@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@nycfoodiegirll/video/7672111232874269982",
+  "added_at": "2026-12-18T17:13:17.399663Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50149204",
+      "type": "Dessert"
+    }
+  ]
+}

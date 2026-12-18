@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@dirrtyglam/video/7698881934499269901",
+  "added_at": "2026-12-18T17:12:31.270947Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:09b4654d60fe97e8de41",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Boogie Lab",
+        "address": "4015 Broadway, New York, NY 10032",
+        "latitude": 40.841703,
+        "longitude": -73.939801
+      }
+    }
+  ]
+}

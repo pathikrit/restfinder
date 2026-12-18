@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@njdigest/video/7297249082278694190",
+  "added_at": "2026-12-18T17:15:51.368013Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:4874f652c7f24f8d56fd",
+      "type": "Restaurant",
+      "fallback": {
+        "name": "Cafe Archetypus",
+        "address": "266 Old River Road, Edgewater, NJ 07020",
+        "latitude": 40.80960698378,
+        "longitude": -73.990319912755
+      }
+    }
+  ]
+}

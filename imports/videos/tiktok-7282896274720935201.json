@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.tiktok.com/@kaitlyneats/video/7282896274720935201",
+  "added_at": "2026-12-18T17:16:00.171959Z",
+  "restaurants": [
+    {
+      "restaurant_id": "nyc_dohmh:50053587",
+      "type": "Restaurant"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "reference": "https://www.instagram.com/reel/DdXuGgxhLxJ/",
+  "added_at": "2026-12-18T15:22:26.007591Z",
+  "restaurants": [
+    {
+      "restaurant_id": "social_video:84c338a3c5013db14c2c",
+      "type": "Bars",
+      "fallback": {
+        "name": "Bar Don't Be Shy",
+        "address": "68 Charlton St, NYC",
+        "latitude": 40.727057,
+        "longitude": -74.006388
+      }
+    }
+  ]
+}
